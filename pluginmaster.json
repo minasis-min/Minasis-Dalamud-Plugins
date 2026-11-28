@@ -2,35 +2,35 @@
   {
     "Name": "Plugin Chat Overlay",
     "InternalName": "PluginChatOverlay",
-    "AssemblyVersion": "1.0.10.0",
+    "AssemblyVersion": "1.0.11.0",
     "DalamudApiLevel": 15,
-    "Punchline": "プラグイン通知をタブ分け可能な専用オーバーレイウィンドウに分離します。",
-    "Description": "プラグイン通知をタブ分け可能な専用オーバーレイウィンドウに分離します。\n分離は初期OFFです。",
+    "Punchline": "Plugin notifications in a tabbed overlay / プラグイン通知をタブ付きオーバーレイに分離",
+    "Description": "Moves plugin notifications into a dedicated overlay with configurable tabs. Notification separation is off by default.\n\nプラグイン通知をタブ分け可能な専用オーバーレイウィンドウに分離します。通知分離は初期OFFです。",
     "ApplicableVersion": "any",
     "Tags": [
       "chat",
       "overlay"
     ],
     "Author": "min",
-    "IconUrl": "https://github.com/minasis-min/PluginChatOverlay/releases/download/v1.0.10.0/icon.png",
+    "IconUrl": "https://github.com/minasis-min/PluginChatOverlay/releases/download/v1.0.11.0/icon.png",
     "RepoUrl": "https://github.com/minasis-min/PluginChatOverlay",
     "IsHide": false,
     "IsTestingExclusive": false,
     "CategoryTags": [
       "UI"
     ],
-    "DownloadLinkInstall": "https://github.com/minasis-min/PluginChatOverlay/releases/download/v1.0.10.0/PluginChatOverlay.zip",
-    "DownloadLinkUpdate": "https://github.com/minasis-min/PluginChatOverlay/releases/download/v1.0.10.0/PluginChatOverlay.zip",
-    "LastUpdate": 1794314362,
-    "Changelog": "対応するプラグインのトースト通知の表示、Lifestream移動案内の分離、チャットタブの並べ替えを追加。設定画面を整理しました。"
+    "DownloadLinkInstall": "https://github.com/minasis-min/PluginChatOverlay/releases/download/v1.0.11.0/PluginChatOverlay.zip",
+    "DownloadLinkUpdate": "https://github.com/minasis-min/PluginChatOverlay/releases/download/v1.0.11.0/PluginChatOverlay.zip",
+    "LastUpdate": 1795860626,
+    "Changelog": "設定画面と操作メニューが英語・日本語に対応しました。ゲームログの分類名も表示言語に合わせます。UI方式と言語の切り替えは「基本」にまとめました。"
   },
   {
     "Name": "Tooltip Extras",
     "InternalName": "TooltipExtras",
-    "AssemblyVersion": "1.1.41.0",
+    "AssemblyVersion": "1.1.42.0",
     "DalamudApiLevel": 15,
-    "Punchline": "ツールチップの追加情報を見やすく表示",
-    "Description": "アイテム・アクションの追加情報を専用パネルに表示します。価格情報の分離、収納状態・衣装セット、追加パッチの表示に対応。",
+    "Punchline": "Extra details in a separate tooltip panel / ツールチップの追加情報を見やすく表示",
+    "Description": "Shows extra item and action details in a separate panel. Supports price information, storage status, outfit sets, and the patch in which an item or action was introduced.\n\nアイテム・アクションの追加情報を専用パネルに表示します。価格情報の分離、収納状態・衣装セット、追加パッチの表示に対応。",
     "ApplicableVersion": "any",
     "Tags": [
       "tooltip",
@@ -38,38 +38,38 @@
     ],
     "Author": "min",
     "RepoUrl": "https://github.com/minasis-min/TooltipExtras",
-    "IconUrl": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.41.0/icon.png",
+    "IconUrl": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.42.0/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
     "CategoryTags": [
       "UI"
     ],
-    "DownloadLinkInstall": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.41.0/TooltipExtras.zip",
-    "DownloadLinkUpdate": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.41.0/TooltipExtras.zip",
-    "LastUpdate": 1794371953,
-    "Changelog": "- Simple Tweaksが追記するアクションIDの分離を修正しました。ダブルチェックなど、別のアクションに置き換わる場合にも対応しました。\n- フック用メモリの一時的な確保失敗で分離が止まった場合に、自動で再接続を試みるようにしました。\n- Allagan Tools、Simple Tweaks、Item Vendor Locationで共通の接続障害が起きた場合は、通知をまとめ、診断で原因を確認できるようにしました。"
+    "DownloadLinkInstall": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.42.0/TooltipExtras.zip",
+    "DownloadLinkUpdate": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.42.0/TooltipExtras.zip",
+    "LastUpdate": 1795860626,
+    "Changelog": "設定画面と追加情報の見出しが英語・日本語に対応しました。UI方式と言語の切り替えを「基本」にまとめ、自動保存中に設定項目の位置が動かないようにしました。"
   },
   {
     "Author": "min",
     "Name": "Spend Me Maybe",
     "InternalName": "SpendMeMaybe",
-    "AssemblyVersion": "0.9.0.0",
+    "AssemblyVersion": "0.9.1.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "貨幣・交換アイテムの所持数を表示",
-    "Description": "所持数としきい値をオーバーレイ表示し、アイコンクリックで登録コマンドを実行します。/spendmemaybe で設定を開きます。",
+    "Punchline": "Track currency and exchange item counts / 貨幣・交換アイテムの所持数を表示",
+    "Description": "Shows item counts and thresholds in an overlay. Click an icon to run its saved command. Run /spendmemaybe to open settings.\n\n所持数としきい値をオーバーレイ表示し、アイコンクリックで登録コマンドを実行します。/spendmemaybe で設定を開きます。",
     "Tags": [
       "currency",
       "overlay",
       "items"
     ],
     "RepoUrl": "https://github.com/minasis-min/SpendMeMaybe",
-    "IconUrl": "https://github.com/minasis-min/SpendMeMaybe/releases/download/v0.9.0.0/icon.png",
-    "DownloadLinkInstall": "https://github.com/minasis-min/SpendMeMaybe/releases/download/v0.9.0.0/SpendMeMaybe.zip",
-    "DownloadLinkUpdate": "https://github.com/minasis-min/SpendMeMaybe/releases/download/v0.9.0.0/SpendMeMaybe.zip",
+    "IconUrl": "https://github.com/minasis-min/SpendMeMaybe/releases/download/v0.9.1.0/icon.png",
+    "DownloadLinkInstall": "https://github.com/minasis-min/SpendMeMaybe/releases/download/v0.9.1.0/SpendMeMaybe.zip",
+    "DownloadLinkUpdate": "https://github.com/minasis-min/SpendMeMaybe/releases/download/v0.9.1.0/SpendMeMaybe.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "所持数と貨幣名のフォント・サイズ・縁取りを調整できます。「レイアウト → スタイル → 文字」で設定します。",
-    "LastUpdate": "1794380005"
+    "Changelog": "設定・アイテム表示・名前検索が英語・日本語に対応しました。狭い画面では登録一覧と詳細を縦に並べ、保存に失敗したときは画面下部に表示します。",
+    "LastUpdate": "1795860626"
   }
 ]
