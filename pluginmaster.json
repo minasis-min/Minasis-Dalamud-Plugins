@@ -71,5 +71,23 @@
     "IsTestingExclusive": false,
     "Changelog": "設定画面の入力・配置を整理し、最小幅で一覧カードが伸び続ける問題を修正しました。",
     "LastUpdate": "1796174282"
+  },
+  {
+    "Author": "min",
+    "Name": "XHB Ghost",
+    "InternalName": "XHBGhost",
+    "AssemblyVersion": "0.1.0.65",
+    "DalamudApiLevel": 15,
+    "Punchline": "Extra cross hotbars for your controller / パッド用のクロスホットバーを追加",
+    "Description": "背面ボタンなどの追加ボタン付きパッド向け。いつものXHBを変えずに、8枠の追加バーを呼び出せます。設定は /xhbghost。パッド入力は初期オフです。 Adds an eight-slot cross hotbar for controllers with extra buttons; open settings with /xhbghost. Controller input is off by default. Japanese and English UI.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/minasis-min/XHBGhost",
+    "IconUrl": "https://github.com/minasis-min/XHBGhost/releases/download/v0.1.0.65/icon.png",
+    "DownloadLinkInstall": "https://github.com/minasis-min/XHBGhost/releases/download/v0.1.0.65/XHBGhost.zip",
+    "DownloadLinkUpdate": "https://github.com/minasis-min/XHBGhost/releases/download/v0.1.0.65/XHBGhost.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797653098,
+    "Changelog": "追加ボタン付きパッド向けの8枠クロスホットバー。日本語・英語対応。 / Initial release: extra eight-slot cross hotbars for controllers with extra buttons, in Japanese and English."
   }
 ]
