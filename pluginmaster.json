@@ -27,7 +27,7 @@
   {
     "Name": "Tooltip Extras",
     "InternalName": "TooltipExtras",
-    "AssemblyVersion": "1.1.46.0",
+    "AssemblyVersion": "1.1.53.0",
     "DalamudApiLevel": 15,
     "Punchline": "Extra details in a separate tooltip panel / ツールチップの追加情報を見やすく表示",
     "Description": "Shows extra item and action details in a separate panel. Supports price information, storage status, outfit sets, and the patch in which an item or action was introduced.\n\nアイテム・アクションの追加情報を専用パネルに表示します。価格情報の分離、収納状態・衣装セット、追加パッチの表示に対応。",
@@ -38,16 +38,16 @@
     ],
     "Author": "min",
     "RepoUrl": "https://github.com/minasis-min/TooltipExtras",
-    "IconUrl": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.46.0/icon.png",
+    "IconUrl": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.53.0/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
     "CategoryTags": [
       "UI"
     ],
-    "DownloadLinkInstall": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.46.0/TooltipExtras.zip",
-    "DownloadLinkUpdate": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.46.0/TooltipExtras.zip",
-    "LastUpdate": 1797437096,
-    "Changelog": "### 修正 / Fixes\n- マーケット価格・NPC販売・染色情報が通常のアイテムツールチップに表示される不具合を修正しました。これらの情報は Tooltip Extras の専用パネルに表示されます。\n- Fixed an issue where market prices, NPC vendor information, and dye details appeared in the default item tooltip. These details now appear in the Tooltip Extras panel."
+    "DownloadLinkInstall": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.53.0/TooltipExtras.zip",
+    "DownloadLinkUpdate": "https://github.com/minasis-min/TooltipExtras/releases/download/v1.1.53.0/TooltipExtras.zip",
+    "LastUpdate": 1798315430,
+    "Changelog": "### 修正 / Fixes\n- NPC販売・市場情報・関連楽譜などの追加情報が元のツールチップに残る問題を修正しました。\n- ゲームやプラグインの軽微な更新後も、追加情報を分離しやすくしました。\n\n- Fixed an issue where NPC vendor details, market information, and related orchestrion rolls could remain in the original tooltip.\n- Improved compatibility with minor game and plugin updates."
   },
   {
     "Author": "min",
